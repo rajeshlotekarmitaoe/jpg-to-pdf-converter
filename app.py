@@ -57,6 +57,44 @@ html, body, [class*="css"] {
     padding-bottom: 3rem;
 }
 
+.st-key-seo_information_section {
+    background: #f8fafc;
+    border: 1px solid #e8edf5;
+    border-radius: 18px;
+    padding: 22px 24px 18px;
+    margin-top: 34px;
+    color: #64748b;
+}
+
+.st-key-seo_information_section h2 {
+    color: #64748b !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 1.35rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.2px;
+}
+
+.st-key-seo_information_section h3 {
+    color: #718096 !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 1.05rem !important;
+    font-weight: 650 !important;
+}
+
+.st-key-seo_information_section p,
+.st-key-seo_information_section label {
+    color: #78879a !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.94rem !important;
+    line-height: 1.75 !important;
+}
+
+.st-key-seo_information_section [data-testid="stExpander"] {
+    background: rgba(255,255,255,0.68);
+    border: 1px solid #e8edf5;
+    border-radius: 10px;
+}
+
 .main-title {
     font-family: 'Manrope', sans-serif;
     font-size: clamp(2rem, 3.4vw, 2.8rem);
@@ -2253,6 +2291,109 @@ else:
                 "Please upload a JPG, JPEG or PNG photograph "
                 "to get started."
             )
+
+    # ==========================================
+    with st.container(border=True, key="seo_information_section"):
+        # SEO CONTENT - TOOL INFORMATION & FAQ
+        # Kept below the tools so it does not interrupt
+        # the main conversion, compression or resizing workflow.
+        # ==========================================
+
+        st.markdown(
+            '<h2 style="color:#172554; font-family:Manrope,sans-serif;">Online JPG, PDF and Photo Tools</h2>',
+            unsafe_allow_html=True
+        )
+
+        st.write(
+            "JPG to PDF Converter & Resizer brings everyday image and document "
+            "tasks together in one place. Convert JPG, JPEG and PNG images into "
+            "a PDF, turn PDF pages into JPG images, reduce image or PDF file sizes, "
+            "and prepare passport photographs and signatures with custom dimensions."
+        )
+
+        st.markdown(
+            '<h3 style="color:#172554; font-family:Manrope,sans-serif;">Convert Images and PDF Files</h3>',
+            unsafe_allow_html=True
+        )
+        st.write(
+            "Use the JPG to PDF converter to combine one or more JPG, JPEG or PNG "
+            "images into a PDF document. You can also convert PDF pages into "
+            "individual JPG images for easier sharing and use."
+        )
+
+        st.markdown(
+            '<h3 style="color:#172554; font-family:Manrope,sans-serif;">Compress JPG and PDF Files</h3>',
+            unsafe_allow_html=True
+        )
+        st.write(
+            "The JPG compressor reduces image file size by adjusting image quality "
+            "while keeping the original pixel dimensions. The PDF compressor offers "
+            "Balanced and Maximum modes, so you can choose an approach based on "
+            "your file-size and output needs."
+        )
+
+        st.markdown(
+            '<h3 style="color:#172554; font-family:Manrope,sans-serif;">Resize Passport Photos and Signatures</h3>',
+            unsafe_allow_html=True
+        )
+        st.write(
+            "Use the photo and signature resizer to prepare an image with a "
+            "passport-size preset or custom pixel dimensions. Check the preview "
+            "before downloading the resized image."
+        )
+
+        st.markdown(
+            '<h2 style="color:#172554; font-family:Manrope,sans-serif;">Frequently Asked Questions</h2>',
+            unsafe_allow_html=True
+        )
+
+        with st.expander("How can I convert JPG images to PDF online?"):
+            st.write(
+                "Open the JPG / PDF Converter section, choose JPG to PDF, upload "
+                "one or more JPG, JPEG or PNG images, and use the available "
+                "conversion option to create your PDF."
+            )
+
+        with st.expander("Can I convert multiple images into one PDF?"):
+            st.write(
+                "Yes. Select JPG to PDF and upload multiple supported images. "
+                "The converter combines the uploaded images into a single PDF."
+            )
+
+        with st.expander("Can I convert PDF pages into JPG images?"):
+            st.write(
+                "Yes. Choose PDF to JPG in the converter, upload your PDF, and "
+                "process its pages into JPG image files."
+            )
+
+        with st.expander("Does JPG compression change image dimensions?"):
+            st.write(
+                "The JPG compression tool reduces file size through quality "
+                "adjustment and is designed to preserve the original pixel dimensions."
+            )
+
+        with st.expander("What is the difference between Balanced and Maximum PDF compression?"):
+            st.write(
+                "Balanced compression applies PDF optimization without rasterizing "
+                "the pages. Maximum compression can reduce file size further by "
+                "re-rendering pages as images, which may reduce visual quality "
+                "and selectable text."
+            )
+
+        with st.expander("Can I resize a passport photo to custom dimensions?"):
+            st.write(
+                "Yes. In the Passport Photo & Signature Resizer section, choose "
+                "the custom dimensions option and enter the required width and "
+                "height in pixels. Review the preview before downloading."
+            )
+
+        st.caption(
+            "Choose the appropriate output settings for your intended use. "
+            "Always check the final file against the requirements of the "
+            "organization or service where you plan to submit it."
+        )
+
+
 
     # ==========================================
     # FOOTER - LEGAL LINKS (SEPARATE FROM APP TOOLS)
