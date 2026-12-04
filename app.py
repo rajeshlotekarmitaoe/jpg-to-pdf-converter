@@ -13,7 +13,7 @@ from PIL import Image, ImageOps
 # ==========================================
 
 st.set_page_config(
-    page_title="JPG PDF Converter | Smart File Studio",
+    page_title="JPG to PDF Converter & Resizer | Free Online Tool",
     page_icon="📄",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -892,8 +892,8 @@ st.markdown("""
 <div class="hero-shell">
   <div class="hero-copy">
     <div class="hero-kicker">✦ SMART FILE TOOLKIT</div>
-    <div class="main-title">JPG PDF Converter</div>
-    <div class="tagline">Everything you need to convert, compress and resize files — in one simple workspace.</div>
+    <h1 class="main-title">JPG to PDF Converter &amp; Resizer</h1>
+    <div class="tagline">Convert JPG, JPEG and PNG images to PDF, compress JPG and PDF files, and resize passport photos and signatures online.</div>
     <div class="hero-pills">
       <span class="hero-pill">↔ JPG / PDF Conversion</span>
       <span class="hero-pill">✦ Smart Compression</span>
