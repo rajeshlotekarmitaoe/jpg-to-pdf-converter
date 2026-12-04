@@ -2305,10 +2305,11 @@ else:
         )
 
         st.write(
-            "JPG to PDF Converter & Resizer brings everyday image and document "
-            "tasks together in one place. Convert JPG, JPEG and PNG images into "
-            "a PDF, turn PDF pages into JPG images, reduce image or PDF file sizes, "
-            "and prepare passport photographs and signatures with custom dimensions."
+            "JPG to PDF Converter & Resizer is a free online tool for everyday "
+            "image and document tasks. Use the JPG to PDF converter to turn JPG, "
+            "JPEG and PNG images into a PDF, convert PDF pages to JPG, compress "
+            "image files, reduce PDF size, and resize passport photos and signatures "
+            "with custom dimensions."
         )
 
         st.markdown(
@@ -2316,9 +2317,9 @@ else:
             unsafe_allow_html=True
         )
         st.write(
-            "Use the JPG to PDF converter to combine one or more JPG, JPEG or PNG "
-            "images into a PDF document. You can also convert PDF pages into "
-            "individual JPG images for easier sharing and use."
+            "Use this free online JPG to PDF converter to combine one or more JPG, "
+            "JPEG or PNG images into a single PDF document. You can also convert "
+            "PDF pages into individual JPG images for easier sharing and use."
         )
 
         st.markdown(
@@ -2326,10 +2327,11 @@ else:
             unsafe_allow_html=True
         )
         st.write(
-            "The JPG compressor reduces image file size by adjusting image quality "
-            "while keeping the original pixel dimensions. The PDF compressor offers "
-            "Balanced and Maximum modes, so you can choose an approach based on "
-            "your file-size and output needs."
+            "Use the image compressor to compress JPG files and reduce image size "
+            "while keeping the original pixel dimensions. You can enter a target size "
+            "in KB, such as 50 KB or 100 KB; the closest achievable result depends "
+            "on the original image. The free PDF compressor helps reduce PDF size "
+            "with Balanced and Maximum compression modes."
         )
 
         st.markdown(
@@ -2337,9 +2339,10 @@ else:
             unsafe_allow_html=True
         )
         st.write(
-            "Use the photo and signature resizer to prepare an image with a "
-            "passport-size preset or custom pixel dimensions. Check the preview "
-            "before downloading the resized image."
+            "Use this passport photo resizer and passport size photo maker to "
+            "prepare a photograph with the available passport-size preset or custom "
+            "pixel dimensions. You can also resize signatures. Check the preview "
+            "before downloading the image."
         )
 
         st.markdown(
@@ -2366,10 +2369,28 @@ else:
                 "process its pages into JPG image files."
             )
 
+        with st.expander("Can I compress an image to 50KB or 100KB?"):
+            st.write(
+                "You can enter a target file size in KB, including 50 KB or 100 KB. "
+                "The tool reduces JPG file size by adjusting image quality while "
+                "preserving the original pixel dimensions. The exact target may not "
+                "be achievable for every image; in that case, the tool provides the "
+                "smallest result reached with quality adjustment alone."
+            )
+
         with st.expander("Does JPG compression change image dimensions?"):
             st.write(
-                "The JPG compression tool reduces file size through quality "
-                "adjustment and is designed to preserve the original pixel dimensions."
+                "No. The JPG compressor adjusts image quality to reduce file size "
+                "and is designed to preserve the original pixel dimensions."
+            )
+
+        with st.expander("How can I reduce PDF size online?"):
+            st.write(
+                "Open the JPG & PDF Compressor section, upload your PDF and choose "
+                "the available compression mode. Balanced mode applies PDF "
+                "optimization. Maximum mode can reduce PDF size further by "
+                "re-rendering pages as images, which may affect visual quality "
+                "and selectable text."
             )
 
         with st.expander("What is the difference between Balanced and Maximum PDF compression?"):
@@ -2378,6 +2399,14 @@ else:
                 "the pages. Maximum compression can reduce file size further by "
                 "re-rendering pages as images, which may reduce visual quality "
                 "and selectable text."
+            )
+
+        with st.expander("Can I make a passport size photo online?"):
+            st.write(
+                "Yes. Open the Passport Photo & Signature Resizer section and "
+                "choose the passport-size preset or enter custom width and height "
+                "in pixels. Review the preview before downloading. Check the "
+                "required photo dimensions with the organization requesting it."
             )
 
         with st.expander("Can I resize a passport photo to custom dimensions?"):
