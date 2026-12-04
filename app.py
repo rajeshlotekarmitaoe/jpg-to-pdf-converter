@@ -908,988 +908,1367 @@ st.markdown("""
 # MAIN TABS
 # ==========================================
 
-selected_section = st.radio(
-    "Choose a section",
-    [
-        "🔄 JPG / PDF Converter",
-        "📦 JPG & PDF Compressor",
-        "🪪 Passport Photo & Signature Resizer"
-    ],
-    horizontal=True,
-    key="main_section"
-)
-
-
 # ==========================================
-# FEATURE 1: JPG / PDF CONVERTER
+# PHASE 1: PRIVACY POLICY
 # ==========================================
 
-if selected_section == "🔄 JPG / PDF Converter":
+if st.query_params.get("page") == "privacy":
 
     st.markdown(
-        '<div class="section-title">Image & PDF Converter</div>',
+        '<div class="section-title">Privacy Policy</div>',
+        unsafe_allow_html=True
+    )
+
+    st.caption("Effective date: December 4, 2026")
+
+    st.write(
+        "Your privacy matters to us. This policy explains how "
+        "JPG to PDF Converter & Resizer handles files and information "
+        "when you use the website."
+    )
+
+    with st.container(border=True):
+
+        st.subheader("1. Information We Collect")
+
+        st.write(
+            "The conversion, compression and resizing tools do not require "
+            "you to create an account or enter personal details such as "
+            "your name, phone number or email address. The application code "
+            "does not include a user registration or personal-data "
+            "collection form."
+        )
+
+        st.write(
+            "The hosting platform may process technical information, such "
+            "as connection, browser or usage information, to provide and "
+            "secure the service. Such processing is subject to the hosting "
+            "provider's own policies."
+        )
+
+        st.divider()
+        st.subheader("2. Uploaded Files and Processing")
+
+        st.write(
+            "You can upload JPG, JPEG, PNG and PDF files for the tools "
+            "provided on this website. The application processes file "
+            "contents in memory while performing the requested operation. "
+            "The current application code does not explicitly save uploaded "
+            "files as permanent files on the server's local disk."
+        )
+
+        st.write(
+            "Some generated output, including a resized photograph, is held "
+            "temporarily in the Streamlit session state so that it can be "
+            "shown and downloaded. Temporary data may remain available "
+            "during the active session and is subject to the hosting "
+            "environment's session and resource lifecycle. We cannot promise "
+            "an exact deletion time."
+        )
+
+        st.write(
+            "Please download your processed file when it is ready and keep "
+            "your own copy. Do not upload documents containing highly "
+            "confidential or sensitive information unless you are comfortable "
+            "using this online service."
+        )
+
+        st.divider()
+        st.subheader("3. Data Sharing")
+
+        st.write(
+            "The application does not contain a feature that sells or "
+            "intentionally shares uploaded file contents for advertising. "
+            "However, the website relies on third-party hosting infrastructure "
+            "to operate. The hosting provider may process information as "
+            "necessary to deliver, maintain and secure the service, under "
+            "its applicable terms and privacy practices."
+        )
+
+        st.divider()
+        st.subheader("4. Cookies and Hosting Services")
+
+        st.write(
+            "The website is hosted using Streamlit Community Cloud. The "
+            "hosting platform may use cookies or similar technologies and "
+            "process technical data required for website functionality, "
+            "security and performance. Please review the hosting provider's "
+            "current privacy documentation for details about its practices."
+        )
+
+        st.divider()
+        st.subheader("5. Data Security")
+
+        st.write(
+            "We aim to use the processing and hosting features available to "
+            "us responsibly. However, no internet service or electronic "
+            "transmission can be guaranteed to be completely secure. Users "
+            "should avoid uploading information they are not comfortable "
+            "processing through an online service."
+        )
+
+        st.divider()
+        st.subheader("6. Children's Privacy")
+
+        st.write(
+            "This website is a general-purpose file utility and is not "
+            "designed to knowingly collect personal information from children."
+        )
+
+        st.divider()
+        st.subheader("7. Changes to This Privacy Policy")
+
+        st.write(
+            "We may update this policy when the website, its features or "
+            "applicable requirements change. The revised policy will be "
+            "published on this page with an updated effective date."
+        )
+
+        st.divider()
+        st.subheader("8. Contact Us")
+
+        st.write(
+            "If you have questions about this Privacy Policy, please email "
+            "us at lotekarrajesh21@gmail.com."
+        )
+
+        st.divider()
+        st.subheader("9. Your Acknowledgement")
+
+        st.write(
+            "By using this website, you acknowledge that you have read "
+            "this Privacy Policy."
+        )
+
+    st.caption(
+        "JPG to PDF Converter & Resizer · Privacy Policy"
+    )
+
+    st.markdown(
+        '<div style="margin-top: 30px; text-align: center;"><a href="?" target="_self" style="color: #6b7fd7; text-decoration: none;">← Back to tools</a></div>',
+        unsafe_allow_html=True
+    )
+
+
+elif st.query_params.get("page") == "terms":
+
+    st.markdown(
+        '<div class="section-title">Terms &amp; Conditions</div>',
+        unsafe_allow_html=True
+    )
+
+    st.caption("Effective date: December 4, 2026")
+
+    st.write(
+        "These Terms & Conditions apply to your access to and use of "
+        "JPG to PDF Converter & Resizer. By using the website, you agree "
+        "to these terms. If you do not agree, please do not use the service."
+    )
+
+    with st.container(border=True):
+
+        st.subheader("1. About the Service")
+        st.write(
+            "The website provides online tools for image and PDF conversion, "
+            "file compression, and photograph or signature resizing. Features "
+            "may be changed, suspended or discontinued as the website develops."
+        )
+
+        st.divider()
+        st.subheader("2. Acceptable Use")
+        st.write(
+            "You agree to use the website only for lawful purposes. You must "
+            "not use it to process, distribute or create content that violates "
+            "applicable laws or another person's rights, or to interfere with "
+            "the website, its hosting infrastructure or other users' access."
+        )
+
+        st.divider()
+        st.subheader("3. Your Files and Responsibilities")
+        st.write(
+            "You are responsible for the files you upload and must have the "
+            "necessary rights or permission to use them. Do not upload files "
+            "that you are not authorized to process. Keep a backup of your "
+            "original files before using the tools."
+        )
+
+        st.write(
+            "Files are processed to provide the operation you request. As "
+            "described in the Privacy Policy, the current application processes "
+            "file contents in memory and may temporarily hold generated output "
+            "in the active session. You should download your output when it is "
+            "ready; the website does not promise permanent file storage or a "
+            "specific retention period."
+        )
+
+        st.divider()
+        st.subheader("4. Output and Accuracy")
+        st.write(
+            "Conversion, compression and resizing results can vary depending "
+            "on the source file, file format, settings and technical limitations. "
+            "You are responsible for checking that downloaded files are "
+            "complete, readable and suitable for your intended use. The tools "
+            "do not guarantee acceptance of photographs or documents by any "
+            "government office, employer, institution or other third party."
+        )
+
+        st.divider()
+        st.subheader("5. Availability and Changes")
+        st.write(
+            "We aim to keep the website available, but uninterrupted or "
+            "error-free operation cannot be guaranteed. Access may be limited "
+            "temporarily for maintenance, updates, security or reasons beyond "
+            "our control. Features and these terms may be updated from time "
+            "to time. The latest version will be published on this page."
+        )
+
+        st.divider()
+        st.subheader("6. Third-Party Services")
+        st.write(
+            "The website is hosted using Streamlit Community Cloud and may "
+            "depend on third-party infrastructure or services. Their own terms "
+            "and policies may apply to your use of those services. We are not "
+            "responsible for services or websites that we do not operate."
+        )
+
+        st.divider()
+        st.subheader("7. Disclaimer")
+        st.write(
+            "The website and its tools are provided on an 'as is' and "
+            "'as available' basis, to the extent permitted by applicable law. We "
+            "make no guarantee that the service will meet every requirement, "
+            "produce a particular result or be compatible with every file or device."
+        )
+
+        st.divider()
+        st.subheader("8. Limitation of Liability")
+        st.write(
+            "To the extent permitted by applicable law, the website operators "
+            "will not be liable for indirect, incidental or consequential loss, "
+            "loss of data, or loss arising from inability to use the service. "
+            "Nothing in these terms excludes liability that cannot legally be "
+            "excluded or limited."
+        )
+
+        st.divider()
+        st.subheader("9. Intellectual Property")
+        st.write(
+            "You retain responsibility for and any rights you hold in the files "
+            "you upload. The website's name, design, interface and original "
+            "content may not be copied or reused in a way that infringes "
+            "applicable rights. These terms do not transfer ownership of your files."
+        )
+
+        st.divider()
+        st.subheader("10. Governing Law")
+        st.write(
+            "These terms are subject to applicable laws and regulations. Any "
+            "dispute will be handled by the courts or authorities that have "
+            "jurisdiction under applicable law."
+        )
+
+        st.divider()
+        st.subheader("11. Contact")
+        st.write(
+            "If you have questions about these terms, please email us at "
+            "lotekarrajesh21@gmail.com."
+        )
+
+    st.caption("JPG to PDF Converter & Resizer · Terms & Conditions")
+    st.markdown(
+        '<div style="margin-top: 30px; text-align: center;"><a href="?" target="_self" style="color: #6b7fd7; text-decoration: none;">← Back to tools</a></div>',
+        unsafe_allow_html=True
+    )
+
+
+elif st.query_params.get("page") == "about":
+
+    st.markdown(
+        '<div class="section-title">About Us</div>',
         unsafe_allow_html=True
     )
 
     st.write(
-        "Convert JPG images into PDF or PDF pages into JPG images."
+        "JPG to PDF Converter & Resizer is a simple online file utility "
+        "designed to make everyday image and PDF tasks easier. The website "
+        "brings commonly used tools together in one place, with a clear and "
+        "straightforward interface."
     )
 
-    conversion_type = st.radio(
-        "Select Conversion Type",
-        ["JPG to PDF", "PDF to JPG"],
-        horizontal=True,
-        key="conversion_type"
-    )
-
-    st.divider()
-
-    if conversion_type == "JPG to PDF":
-
-        st.subheader("🖼️ Image to PDF Converter")
-
-        uploaded_images = st.file_uploader(
-            "Upload JPG, JPEG or PNG Images",
-            type=["jpg", "jpeg", "png"],
-            accept_multiple_files=True,
-            key="jpg_to_pdf"
+    with st.container(border=True):
+        st.subheader("What You Can Do")
+        st.write(
+            "Convert JPG, JPEG and PNG images into PDF files, or convert PDF "
+            "pages into image files."
+        )
+        st.write(
+            "Compress JPG images and PDF documents using the available "
+            "settings to help reduce file size."
+        )
+        st.write(
+            "Resize passport photographs and signatures using a preset or "
+            "custom dimensions."
         )
 
-        if uploaded_images:
+        st.divider()
+        st.subheader("Our Approach")
+        st.write(
+            "We aim to keep file tasks accessible and easy to understand. "
+            "The tools are designed to work directly in your browser-based "
+            "session without requiring you to create an account. Please review "
+            "our Privacy Policy to understand how uploaded files and temporary "
+            "processing data are handled."
+        )
 
-            st.success(
-                f"{len(uploaded_images)} image(s) uploaded."
+        st.divider()
+        st.subheader("Use the Results Responsibly")
+        st.write(
+            "Processing results can depend on the original file and the "
+            "settings selected. Always check your downloaded files before "
+            "using or submitting them, especially when a specific size, "
+            "format or document standard is required."
+        )
+
+    st.caption("JPG to PDF Converter & Resizer · About Us")
+    st.markdown(
+        '<div style="margin-top: 30px; text-align: center;"><a href="?" target="_self" style="color: #6b7fd7; text-decoration: none;">← Back to tools</a></div>',
+        unsafe_allow_html=True
+    )
+
+
+
+elif st.query_params.get("page") == "contact":
+
+    st.markdown(
+        '<div class="section-title">Contact Us</div>',
+        unsafe_allow_html=True
+    )
+
+    st.write(
+        "Have a question, feedback or a problem while using JPG to PDF "
+        "Converter & Resizer? You can reach us by email."
+    )
+
+    with st.container(border=True):
+        st.subheader("Email Support")
+        st.write(
+            "For questions, suggestions or technical issues, contact us at:"
+        )
+        st.markdown(
+            "[lotekarrajesh21@gmail.com](mailto:lotekarrajesh21@gmail.com)"
+        )
+        st.caption(
+            "When reporting an issue, please describe the tool you were using "
+            "and the problem you experienced. Avoid sending confidential "
+            "documents or sensitive personal information."
+        )
+
+    st.caption("JPG to PDF Converter & Resizer · Contact Us")
+    st.markdown(
+        '<div style="margin-top: 30px; text-align: center;"><a href="?" target="_self" style="color: #6b7fd7; text-decoration: none;">← Back to tools</a></div>',
+        unsafe_allow_html=True
+    )
+
+else:
+    selected_section = st.radio(
+        "Choose a section",
+        [
+            "🔄 JPG / PDF Converter",
+            "📦 JPG & PDF Compressor",
+            "🪪 Passport Photo & Signature Resizer",
+        ],
+        horizontal=True,
+        key="main_section"
+    )
+
+
+    # ==========================================
+    # FEATURE 1: JPG / PDF CONVERTER
+    # ==========================================
+
+    if selected_section == "🔄 JPG / PDF Converter":
+
+        st.markdown(
+            '<div class="section-title">Image & PDF Converter</div>',
+            unsafe_allow_html=True
+        )
+
+        st.write(
+            "Convert JPG images into PDF or PDF pages into JPG images."
+        )
+
+        conversion_type = st.radio(
+            "Select Conversion Type",
+            ["JPG to PDF", "PDF to JPG"],
+            horizontal=True,
+            key="conversion_type"
+        )
+
+        st.divider()
+
+        if conversion_type == "JPG to PDF":
+
+            st.subheader("🖼️ Image to PDF Converter")
+
+            uploaded_images = st.file_uploader(
+                "Upload JPG, JPEG or PNG Images",
+                type=["jpg", "jpeg", "png"],
+                accept_multiple_files=True,
+                key="jpg_to_pdf"
             )
 
-            with st.expander("Preview Images"):
+            if uploaded_images:
 
-                preview_columns = st.columns(3)
+                st.success(
+                    f"{len(uploaded_images)} image(s) uploaded."
+                )
 
-                for index, uploaded_file in enumerate(uploaded_images):
+                with st.expander("Preview Images"):
 
-                    image = Image.open(
-                        io.BytesIO(uploaded_file.getvalue())
-                    )
+                    preview_columns = st.columns(3)
 
-                    with preview_columns[index % 3]:
+                    for index, uploaded_file in enumerate(uploaded_images):
 
-                        st.image(
-                            image,
-                            caption=uploaded_file.name,
-                            use_container_width=True
+                        image = Image.open(
+                            io.BytesIO(uploaded_file.getvalue())
                         )
 
-            if st.button("🔄 Convert Images to PDF"):
-
-                try:
-
-                    with st.spinner("Creating PDF..."):
-
-                        pdf_output = convert_jpg_to_pdf(
-                            uploaded_images
-                        )
-
-                    st.success("PDF created successfully!")
-
-                    st.metric(
-                        "Output PDF Size",
-                        f"{size_mb(pdf_output):.2f} MB"
-                    )
-
-                    st.download_button(
-                        "⬇️ Download PDF",
-                        data=pdf_output,
-                        file_name="converted_images.pdf",
-                        mime="application/pdf"
-                    )
-
-                except Exception as error:
-                    st.error(f"Conversion failed: {error}")
-
-        else:
-
-            st.info("Upload one or multiple JPG, JPEG or PNG images.")
-
-    else:
-
-        st.subheader("📄 PDF to JPG Converter")
-
-        uploaded_pdf = st.file_uploader(
-            "Upload PDF File",
-            type=["pdf"],
-            key="pdf_to_jpg"
-        )
-
-        dpi = st.selectbox(
-            "Image Resolution (DPI)",
-            [72, 100, 150, 200, 300],
-            index=2
-        )
-
-        quality = st.slider(
-            "JPG Image Quality",
-            40, 100, 90, 5
-        )
-
-        if uploaded_pdf:
-
-            if st.button("🔄 Convert PDF to JPG"):
-
-                try:
-
-                    with st.spinner("Converting PDF pages..."):
-
-                        jpg_files = convert_pdf_to_jpg(
-                            uploaded_pdf,
-                            dpi,
-                            quality
-                        )
-
-                    st.success(
-                        f"{len(jpg_files)} page(s) converted."
-                    )
-
-                    preview_columns = st.columns(2)
-
-                    for index, (filename, image_bytes) in enumerate(jpg_files):
-
-                        with preview_columns[index % 2]:
+                        with preview_columns[index % 3]:
 
                             st.image(
-                                image_bytes,
-                                caption=filename,
+                                image,
+                                caption=uploaded_file.name,
                                 use_container_width=True
                             )
 
-                    if len(jpg_files) == 1:
+                if st.button("🔄 Convert Images to PDF"):
 
-                        st.download_button(
-                            "⬇️ Download JPG",
-                            data=jpg_files[0][1],
-                            file_name=jpg_files[0][0],
-                            mime="image/jpeg"
-                        )
+                    try:
 
-                    else:
+                        with st.spinner("Creating PDF..."):
 
-                        zip_output = create_zip(jpg_files)
-
-                        st.download_button(
-                            "⬇️ Download All JPG Images (ZIP)",
-                            data=zip_output,
-                            file_name="converted_pdf_pages.zip",
-                            mime="application/zip"
-                        )
-
-                except Exception as error:
-                    st.error(f"Conversion failed: {error}")
-
-        else:
-
-            st.info("Upload a PDF file to get started.")
-
-
-# ==========================================
-# FEATURE 2: JPG & PDF COMPRESSOR
-# ==========================================
-
-if selected_section == "📦 JPG & PDF Compressor":
-
-    st.markdown(
-        '<div class="section-title">File Compressor</div>',
-        unsafe_allow_html=True
-    )
-
-    st.write(
-        "Compress JPG images and PDF files to your desired size."
-    )
-
-    compression_type = st.radio(
-        "Select File Type",
-        ["JPG Compressor", "PDF Compressor"],
-        horizontal=True,
-        key="compression_type"
-    )
-
-    st.divider()
-
-    # --------------------------------------
-    # JPG COMPRESSOR
-    # --------------------------------------
-
-    if compression_type == "JPG Compressor":
-
-        st.subheader("🖼️ Image Compressor")
-
-        uploaded_jpg = st.file_uploader(
-            "Upload JPG, JPEG or PNG Images",
-            type=["jpg", "jpeg", "png"],
-            accept_multiple_files=True,
-            key="jpg_compress"
-        )
-
-        jpg_target_unit = st.selectbox(
-            "Target Size Unit",
-            ["KB", "MB"],
-            index=1,
-            key="jpg_target_unit"
-        )
-
-        if jpg_target_unit == "KB":
-            target_jpg_value = st.number_input(
-                "Target Size per Image (KB)",
-                min_value=1.0,
-                max_value=512000.0,
-                value=1024.0,
-                step=100.0,
-                key="target_jpg_kb"
-            )
-            target_jpg = target_jpg_value / 1024
-        else:
-            target_jpg_value = st.number_input(
-                "Target Size per Image (MB)",
-                min_value=0.01,
-                max_value=500.0,
-                value=1.0,
-                step=0.1,
-                key="target_jpg_mb"
-            )
-            target_jpg = target_jpg_value
-
-        st.caption(
-            "The target applies separately to each uploaded image."
-        )
-
-        if uploaded_jpg:
-
-            st.success(
-                f"{len(uploaded_jpg)} image(s) uploaded."
-            )
-
-            if st.button("📦 Compress Images"):
-
-                compressed_files = []
-
-                with st.spinner("Compressing images..."):
-
-                    for uploaded_file in uploaded_jpg:
-
-                        try:
-
-                            compressed, message = compress_jpg(
-                                uploaded_file,
-                                target_jpg
+                            pdf_output = convert_jpg_to_pdf(
+                                uploaded_images
                             )
 
-                            compressed_files.append((
-                                uploaded_file.name.rsplit(".", 1)[0]
-                                + "_compressed.jpg",
-                                compressed
-                            ))
+                        st.success("PDF created successfully!")
 
-                        except Exception as error:
-
-                            st.error(
-                                f"{uploaded_file.name}: {error}"
-                            )
-
-                if compressed_files:
-
-                    st.success("Image compression completed!")
-
-                    for filename, compressed in compressed_files:
-
-                        original_name = filename.replace(
-                            "_compressed.jpg", ".jpg"
-                        )
-
-                        original_file = next(
-                            (
-                                item for item in uploaded_jpg
-                                if item.name == original_name
-                            ),
-                            None
-                        )
-
-                        original_size = (
-                            size_mb(original_file.getvalue())
-                            if original_file else 0
-                        )
-
-                        output_size = size_mb(compressed)
-
-                        col1, col2 = st.columns(2)
-
-                        original_bytes_for_metric = (
-                            original_file.getvalue() if original_file else b""
-                        )
-
-                        col1.metric(
-                            f"{filename} - Original",
-                            format_file_size(original_bytes_for_metric, jpg_target_unit)
-                        )
-
-                        col2.metric(
-                            "Compressed Size",
-                            format_file_size(compressed, jpg_target_unit),
-                            delta=format_size_delta(
-                                len(original_bytes_for_metric),
-                                len(compressed),
-                                jpg_target_unit
-                            )
-                        )
-
-                    if len(compressed_files) == 1:
-
-                        st.download_button(
-                            "⬇️ Download Compressed JPG",
-                            data=compressed_files[0][1],
-                            file_name=compressed_files[0][0],
-                            mime="image/jpeg"
-                        )
-
-                    else:
-
-                        compressed_zip = create_zip(
-                            compressed_files
+                        st.metric(
+                            "Output PDF Size",
+                            f"{size_mb(pdf_output):.2f} MB"
                         )
 
                         st.download_button(
-                            "⬇️ Download All Compressed JPGs (ZIP)",
-                            data=compressed_zip,
-                            file_name="compressed_images.zip",
-                            mime="application/zip"
+                            "⬇️ Download PDF",
+                            data=pdf_output,
+                            file_name="converted_images.pdf",
+                            mime="application/pdf"
                         )
 
+                    except Exception as error:
+                        st.error(f"Conversion failed: {error}")
 
-    # --------------------------------------
-    # PDF COMPRESSOR
-    # --------------------------------------
+            else:
 
-    else:
-
-        st.subheader("📄 PDF File Compressor")
-
-        uploaded_pdf_compress = st.file_uploader(
-            "Upload PDF File",
-            type=["pdf"],
-            key="pdf_compress"
-        )
-
-        compression_mode = st.radio(
-            "Select Compression Mode",
-            ["Balanced Compression", "Maximum Compression"],
-            help=(
-                "Balanced preserves document content. "
-                "Maximum converts pages into JPEG images."
-            )
-        )
-
-        pdf_target_unit = st.selectbox(
-            "Target Size Unit",
-            ["KB", "MB"],
-            index=1,
-            key="pdf_target_unit"
-        )
-
-        if pdf_target_unit == "KB":
-            target_pdf_value = st.number_input(
-                "Desired Output Size (KB)",
-                min_value=1.0,
-                max_value=512000.0,
-                value=5120.0,
-                step=100.0,
-                key="target_pdf_kb"
-            )
-            target_pdf = target_pdf_value / 1024
-        else:
-            target_pdf_value = st.number_input(
-                "Desired Output Size (MB)",
-                min_value=0.01,
-                max_value=500.0,
-                value=5.0,
-                step=0.5,
-                key="target_pdf_mb"
-            )
-            target_pdf = target_pdf_value
-
-        if compression_mode == "Balanced Compression":
-
-            st.info(
-                "Uses lossless PDF cleanup and stream compression only. "
-                "Pages and embedded images are not intentionally "
-                "rasterized or recompressed at a lower image quality. "
-                "The selected target size is used only in Maximum "
-                "Compression mode."
-            )
+                st.info("Upload one or multiple JPG, JPEG or PNG images.")
 
         else:
 
-            st.warning(
-                "Maximum Compression rasterizes PDF pages. "
-                "Selectable text, links, forms, bookmarks and "
-                "other interactive document features may be lost. "
-                "The original page count and visual page content "
-                "are retained."
+            st.subheader("📄 PDF to JPG Converter")
+
+            uploaded_pdf = st.file_uploader(
+                "Upload PDF File",
+                type=["pdf"],
+                key="pdf_to_jpg"
             )
 
-        if uploaded_pdf_compress:
-
-            original_pdf_bytes = uploaded_pdf_compress.getvalue()
-
-            st.metric(
-                "Original PDF Size",
-                format_file_size(original_pdf_bytes, pdf_target_unit)
+            dpi = st.selectbox(
+                "Image Resolution (DPI)",
+                [72, 100, 150, 200, 300],
+                index=2
             )
 
-            if st.button("📦 Compress PDF"):
+            quality = st.slider(
+                "JPG Image Quality",
+                40, 100, 90, 5
+            )
 
-                try:
+            if uploaded_pdf:
 
-                    with st.spinner(
-                        "Compressing PDF. Please wait..."
-                    ):
+                if st.button("🔄 Convert PDF to JPG"):
 
-                        if compression_mode == "Balanced Compression":
+                    try:
 
-                            compressed_pdf = compress_pdf_balanced(
-                                uploaded_pdf_compress
+                        with st.spinner("Converting PDF pages..."):
+
+                            jpg_files = convert_pdf_to_jpg(
+                                uploaded_pdf,
+                                dpi,
+                                quality
                             )
 
-                            message = (
-                                "Lossless optimization completed. "
-                                "Pages and embedded images were not "
-                                "intentionally rasterized or reduced "
-                                "in visual quality. If no size reduction "
-                                "was possible, the original PDF was kept."
+                        st.success(
+                            f"{len(jpg_files)} page(s) converted."
+                        )
+
+                        preview_columns = st.columns(2)
+
+                        for index, (filename, image_bytes) in enumerate(jpg_files):
+
+                            with preview_columns[index % 2]:
+
+                                st.image(
+                                    image_bytes,
+                                    caption=filename,
+                                    use_container_width=True
+                                )
+
+                        if len(jpg_files) == 1:
+
+                            st.download_button(
+                                "⬇️ Download JPG",
+                                data=jpg_files[0][1],
+                                file_name=jpg_files[0][0],
+                                mime="image/jpeg"
                             )
 
                         else:
 
-                            compressed_pdf, message = compress_pdf_maximum(
-                                uploaded_pdf_compress,
-                                target_pdf
+                            zip_output = create_zip(jpg_files)
+
+                            st.download_button(
+                                "⬇️ Download All JPG Images (ZIP)",
+                                data=zip_output,
+                                file_name="converted_pdf_pages.zip",
+                                mime="application/zip"
                             )
 
-                    st.success("PDF processing completed!")
-
-                    original_size = size_mb(original_pdf_bytes)
-                    output_size = size_mb(compressed_pdf)
-
-                    col1, col2 = st.columns(2)
-
-                    col1.metric(
-                        "Original Size",
-                        format_file_size(original_pdf_bytes, pdf_target_unit)
-                    )
-
-                    col2.metric(
-                        "Output Size",
-                        format_file_size(compressed_pdf, pdf_target_unit),
-                        delta=format_size_delta(
-                            len(original_pdf_bytes),
-                            len(compressed_pdf),
-                            pdf_target_unit
-                        )
-                    )
-
-                    if output_size < original_size:
-
-                        reduction = (
-                            (original_size - output_size)
-                            / original_size
-                        ) * 100
-
-                        st.success(
-                            f"File size reduced by {reduction:.1f}%"
-                        )
-
-                    elif output_size > original_size:
-
-                        st.warning(
-                            "The optimized PDF is larger than "
-                            "the original. Consider keeping the original."
-                        )
-
-                    else:
-
-                        st.info("No change in file size.")
-
-                    if (
-                        compression_mode == "Maximum Compression"
-                        and output_size > target_pdf
-                    ):
-
-                        st.warning(
-                            f"Requested target of {target_pdf_value:.2f} "
-                            f"{pdf_target_unit} could not be achieved. "
-                            "The smallest tested output has been provided."
-                        )
-
-                    st.info(message)
-
-                    st.download_button(
-                        "⬇️ Download Compressed PDF",
-                        data=compressed_pdf,
-                        file_name="compressed_document.pdf",
-                        mime="application/pdf"
-                    )
-
-                except Exception as error:
-
-                    st.error(
-                        f"PDF compression failed: {error}"
-                    )
-
-        else:
-
-            st.info("Upload a PDF file to start compression.")
-
-
-
-
-# ==========================================
-# FEATURE 3: PASSPORT PHOTO RESIZER
-# ==========================================
-
-if selected_section == "🪪 Passport Photo & Signature Resizer":
-
-    st.markdown(
-        '<div class="section-title">Passport Photo &amp; Signature Resizer</div>',
-        unsafe_allow_html=True
-    )
-
-    st.write(
-        "Create a standard passport-size photo or resize "
-        "your photograph to custom pixel dimensions."
-    )
-
-    st.divider()
-
-    # UPLOAD PHOTOGRAPH
-
-    uploaded_photo = st.file_uploader(
-        "Upload Your Photograph",
-        type=["jpg", "jpeg", "png"],
-        key="passport_photo"
-    )
-
-    if uploaded_photo:
-
-        try:
-
-            original_image = Image.open(
-                io.BytesIO(uploaded_photo.getvalue())
-            )
-
-            original_image = ImageOps.exif_transpose(
-                original_image
-            )
-
-            st.success("Photograph uploaded successfully!")
-
-            # ORIGINAL PHOTO PREVIEW
-
-            with st.expander("Preview Original Photograph"):
-
-                st.image(
-                    original_image,
-                    caption="Original Photograph",
-                    width=180
-                )
-
-                st.caption(
-                    f"Original Dimensions: "
-                    f"{original_image.width} × "
-                    f"{original_image.height} pixels"
-                )
-
-            st.divider()
-
-            # SELECT RESIZING MODE
-
-            st.subheader("Select Photo Size")
-
-            resize_mode = st.radio(
-                "Choose your preferred option:",
-                [
-                    "Passport Size Photo",
-                    "Custom Dimensions (Pixels)"
-                ],
-                horizontal=True,
-                key="passport_resize_mode"
-            )
-
-            # PASSPORT SIZE OPTION
-
-            if resize_mode == "Passport Size Photo":
-
-                st.info(
-                    "Standard Passport Photo: "
-                    "35 × 45 mm "
-                    "(413 × 531 pixels at 300 DPI)"
-                )
-
-                width = 413
-                height = 531
-
-                st.caption(
-                    "The photograph will be centre-cropped "
-                    "to the standard 35 × 45 mm aspect ratio."
-                )
-
-                # PASSPORT SIZE PREVIEW
-
-                passport_preview = ImageOps.fit(
-                    original_image,
-                    (206, 266),
-                    method=Image.Resampling.LANCZOS,
-                    centering=(0.5, 0.5)
-                )
-
-                st.image(
-                    passport_preview,
-                    caption="Passport Size Preview",
-                    width=150
-                )
-
-                passport_preview.close()
-
-            # CUSTOM DIMENSIONS OPTION
+                    except Exception as error:
+                        st.error(f"Conversion failed: {error}")
 
             else:
 
-                st.subheader("Enter Custom Dimensions")
+                st.info("Upload a PDF file to get started.")
 
-                col1, col2 = st.columns([1, 1.2])
 
-                with col1:
+    # ==========================================
+    # FEATURE 2: JPG & PDF COMPRESSOR
+    # ==========================================
 
-                    width = st.number_input(
-                        "Width (Pixels)",
-                        min_value=1,
-                        max_value=10000,
-                        value=100,
-                        step=1,
-                        key="passport_width"
+    if selected_section == "📦 JPG & PDF Compressor":
+
+        st.markdown(
+            '<div class="section-title">File Compressor</div>',
+            unsafe_allow_html=True
+        )
+
+        st.write(
+            "Compress JPG images and PDF files to your desired size."
+        )
+
+        compression_type = st.radio(
+            "Select File Type",
+            ["JPG Compressor", "PDF Compressor"],
+            horizontal=True,
+            key="compression_type"
+        )
+
+        st.divider()
+
+        # --------------------------------------
+        # JPG COMPRESSOR
+        # --------------------------------------
+
+        if compression_type == "JPG Compressor":
+
+            st.subheader("🖼️ Image Compressor")
+
+            uploaded_jpg = st.file_uploader(
+                "Upload JPG, JPEG or PNG Images",
+                type=["jpg", "jpeg", "png"],
+                accept_multiple_files=True,
+                key="jpg_compress"
+            )
+
+            jpg_target_unit = st.selectbox(
+                "Target Size Unit",
+                ["KB", "MB"],
+                index=1,
+                key="jpg_target_unit"
+            )
+
+            if jpg_target_unit == "KB":
+                target_jpg_value = st.number_input(
+                    "Target Size per Image (KB)",
+                    min_value=1.0,
+                    max_value=512000.0,
+                    value=1024.0,
+                    step=100.0,
+                    key="target_jpg_kb"
+                )
+                target_jpg = target_jpg_value / 1024
+            else:
+                target_jpg_value = st.number_input(
+                    "Target Size per Image (MB)",
+                    min_value=0.01,
+                    max_value=500.0,
+                    value=1.0,
+                    step=0.1,
+                    key="target_jpg_mb"
+                )
+                target_jpg = target_jpg_value
+
+            st.caption(
+                "The target applies separately to each uploaded image."
+            )
+
+            if uploaded_jpg:
+
+                st.success(
+                    f"{len(uploaded_jpg)} image(s) uploaded."
+                )
+
+                if st.button("📦 Compress Images"):
+
+                    compressed_files = []
+
+                    with st.spinner("Compressing images..."):
+
+                        for uploaded_file in uploaded_jpg:
+
+                            try:
+
+                                compressed, message = compress_jpg(
+                                    uploaded_file,
+                                    target_jpg
+                                )
+
+                                compressed_files.append((
+                                    uploaded_file.name.rsplit(".", 1)[0]
+                                    + "_compressed.jpg",
+                                    compressed
+                                ))
+
+                            except Exception as error:
+
+                                st.error(
+                                    f"{uploaded_file.name}: {error}"
+                                )
+
+                    if compressed_files:
+
+                        st.success("Image compression completed!")
+
+                        for filename, compressed in compressed_files:
+
+                            original_name = filename.replace(
+                                "_compressed.jpg", ".jpg"
+                            )
+
+                            original_file = next(
+                                (
+                                    item for item in uploaded_jpg
+                                    if item.name == original_name
+                                ),
+                                None
+                            )
+
+                            original_size = (
+                                size_mb(original_file.getvalue())
+                                if original_file else 0
+                            )
+
+                            output_size = size_mb(compressed)
+
+                            col1, col2 = st.columns(2)
+
+                            original_bytes_for_metric = (
+                                original_file.getvalue() if original_file else b""
+                            )
+
+                            col1.metric(
+                                f"{filename} - Original",
+                                format_file_size(original_bytes_for_metric, jpg_target_unit)
+                            )
+
+                            col2.metric(
+                                "Compressed Size",
+                                format_file_size(compressed, jpg_target_unit),
+                                delta=format_size_delta(
+                                    len(original_bytes_for_metric),
+                                    len(compressed),
+                                    jpg_target_unit
+                                )
+                            )
+
+                        if len(compressed_files) == 1:
+
+                            st.download_button(
+                                "⬇️ Download Compressed JPG",
+                                data=compressed_files[0][1],
+                                file_name=compressed_files[0][0],
+                                mime="image/jpeg"
+                            )
+
+                        else:
+
+                            compressed_zip = create_zip(
+                                compressed_files
+                            )
+
+                            st.download_button(
+                                "⬇️ Download All Compressed JPGs (ZIP)",
+                                data=compressed_zip,
+                                file_name="compressed_images.zip",
+                                mime="application/zip"
+                            )
+
+
+        # --------------------------------------
+        # PDF COMPRESSOR
+        # --------------------------------------
+
+        else:
+
+            st.subheader("📄 PDF File Compressor")
+
+            uploaded_pdf_compress = st.file_uploader(
+                "Upload PDF File",
+                type=["pdf"],
+                key="pdf_compress"
+            )
+
+            compression_mode = st.radio(
+                "Select Compression Mode",
+                ["Balanced Compression", "Maximum Compression"],
+                help=(
+                    "Balanced preserves document content. "
+                    "Maximum converts pages into JPEG images."
+                )
+            )
+
+            pdf_target_unit = st.selectbox(
+                "Target Size Unit",
+                ["KB", "MB"],
+                index=1,
+                key="pdf_target_unit"
+            )
+
+            if pdf_target_unit == "KB":
+                target_pdf_value = st.number_input(
+                    "Desired Output Size (KB)",
+                    min_value=1.0,
+                    max_value=512000.0,
+                    value=5120.0,
+                    step=100.0,
+                    key="target_pdf_kb"
+                )
+                target_pdf = target_pdf_value / 1024
+            else:
+                target_pdf_value = st.number_input(
+                    "Desired Output Size (MB)",
+                    min_value=0.01,
+                    max_value=500.0,
+                    value=5.0,
+                    step=0.5,
+                    key="target_pdf_mb"
+                )
+                target_pdf = target_pdf_value
+
+            if compression_mode == "Balanced Compression":
+
+                st.info(
+                    "Uses lossless PDF cleanup and stream compression only. "
+                    "Pages and embedded images are not intentionally "
+                    "rasterized or recompressed at a lower image quality. "
+                    "The selected target size is used only in Maximum "
+                    "Compression mode."
+                )
+
+            else:
+
+                st.warning(
+                    "Maximum Compression rasterizes PDF pages. "
+                    "Selectable text, links, forms, bookmarks and "
+                    "other interactive document features may be lost. "
+                    "The original page count and visual page content "
+                    "are retained."
+                )
+
+            if uploaded_pdf_compress:
+
+                original_pdf_bytes = uploaded_pdf_compress.getvalue()
+
+                st.metric(
+                    "Original PDF Size",
+                    format_file_size(original_pdf_bytes, pdf_target_unit)
+                )
+
+                if st.button("📦 Compress PDF"):
+
+                    try:
+
+                        with st.spinner(
+                            "Compressing PDF. Please wait..."
+                        ):
+
+                            if compression_mode == "Balanced Compression":
+
+                                compressed_pdf = compress_pdf_balanced(
+                                    uploaded_pdf_compress
+                                )
+
+                                message = (
+                                    "Lossless optimization completed. "
+                                    "Pages and embedded images were not "
+                                    "intentionally rasterized or reduced "
+                                    "in visual quality. If no size reduction "
+                                    "was possible, the original PDF was kept."
+                                )
+
+                            else:
+
+                                compressed_pdf, message = compress_pdf_maximum(
+                                    uploaded_pdf_compress,
+                                    target_pdf
+                                )
+
+                        st.success("PDF processing completed!")
+
+                        original_size = size_mb(original_pdf_bytes)
+                        output_size = size_mb(compressed_pdf)
+
+                        col1, col2 = st.columns(2)
+
+                        col1.metric(
+                            "Original Size",
+                            format_file_size(original_pdf_bytes, pdf_target_unit)
+                        )
+
+                        col2.metric(
+                            "Output Size",
+                            format_file_size(compressed_pdf, pdf_target_unit),
+                            delta=format_size_delta(
+                                len(original_pdf_bytes),
+                                len(compressed_pdf),
+                                pdf_target_unit
+                            )
+                        )
+
+                        if output_size < original_size:
+
+                            reduction = (
+                                (original_size - output_size)
+                                / original_size
+                            ) * 100
+
+                            st.success(
+                                f"File size reduced by {reduction:.1f}%"
+                            )
+
+                        elif output_size > original_size:
+
+                            st.warning(
+                                "The optimized PDF is larger than "
+                                "the original. Consider keeping the original."
+                            )
+
+                        else:
+
+                            st.info("No change in file size.")
+
+                        if (
+                            compression_mode == "Maximum Compression"
+                            and output_size > target_pdf
+                        ):
+
+                            st.warning(
+                                f"Requested target of {target_pdf_value:.2f} "
+                                f"{pdf_target_unit} could not be achieved. "
+                                "The smallest tested output has been provided."
+                            )
+
+                        st.info(message)
+
+                        st.download_button(
+                            "⬇️ Download Compressed PDF",
+                            data=compressed_pdf,
+                            file_name="compressed_document.pdf",
+                            mime="application/pdf"
+                        )
+
+                    except Exception as error:
+
+                        st.error(
+                            f"PDF compression failed: {error}"
+                        )
+
+            else:
+
+                st.info("Upload a PDF file to start compression.")
+
+
+
+
+    # ==========================================
+    # FEATURE 3: PASSPORT PHOTO RESIZER
+    # ==========================================
+
+    if selected_section == "🪪 Passport Photo & Signature Resizer":
+
+        st.markdown(
+            '<div class="section-title">Passport Photo &amp; Signature Resizer</div>',
+            unsafe_allow_html=True
+        )
+
+        st.write(
+            "Create a standard passport-size photo or resize "
+            "your photograph to custom pixel dimensions."
+        )
+
+        st.divider()
+
+        # UPLOAD PHOTOGRAPH
+
+        uploaded_photo = st.file_uploader(
+            "Upload Your Photograph",
+            type=["jpg", "jpeg", "png"],
+            key="passport_photo"
+        )
+
+        if uploaded_photo:
+
+            try:
+
+                original_image = Image.open(
+                    io.BytesIO(uploaded_photo.getvalue())
+                )
+
+                original_image = ImageOps.exif_transpose(
+                    original_image
+                )
+
+                st.success("Photograph uploaded successfully!")
+
+                # ORIGINAL PHOTO PREVIEW
+
+                with st.expander("Preview Original Photograph"):
+
+                    st.image(
+                        original_image,
+                        caption="Original Photograph",
+                        width=180
                     )
 
-                    height = st.number_input(
-                        "Height (Pixels)",
-                        min_value=1,
-                        max_value=10000,
-                        value=200,
-                        step=1,
-                        key="passport_height"
+                    st.caption(
+                        f"Original Dimensions: "
+                        f"{original_image.width} × "
+                        f"{original_image.height} pixels"
                     )
+
+                st.divider()
+
+                # SELECT RESIZING MODE
+
+                st.subheader("Select Photo Size")
+
+                resize_mode = st.radio(
+                    "Choose your preferred option:",
+                    [
+                        "Passport Size Photo",
+                        "Custom Dimensions (Pixels)"
+                    ],
+                    horizontal=True,
+                    key="passport_resize_mode"
+                )
+
+                # PASSPORT SIZE OPTION
+
+                if resize_mode == "Passport Size Photo":
 
                     st.info(
-                        f"Selected Dimensions: "
-                        f"{int(width)} × "
-                        f"{int(height)} pixels"
+                        "Standard Passport Photo: "
+                        "35 × 45 mm "
+                        "(413 × 531 pixels at 300 DPI)"
                     )
 
-                with col2:
+                    width = 413
+                    height = 531
 
-                    st.markdown("**Live Crop Preview**")
-
-                    # PREVIEW SIZE LIMIT
-                    # Maximum preview area: 320 x 320 pixels
-
-                    scale = min(
-                        320 / int(width),
-                        320 / int(height)
+                    st.caption(
+                        "The photograph will be centre-cropped "
+                        "to the standard 35 × 45 mm aspect ratio."
                     )
 
-                    preview_width = max(
-                        1,
-                        int(int(width) * scale)
-                    )
+                    # PASSPORT SIZE PREVIEW
 
-                    preview_height = max(
-                        1,
-                        int(int(height) * scale)
-                    )
-
-                    # LIVE CROP PREVIEW
-
-                    live_preview = ImageOps.fit(
+                    passport_preview = ImageOps.fit(
                         original_image,
-                        (preview_width, preview_height),
+                        (206, 266),
                         method=Image.Resampling.LANCZOS,
                         centering=(0.5, 0.5)
                     )
 
                     st.image(
-                        live_preview,
-                        caption=(
-                            f"Preview: {int(width)} × "
-                            f"{int(height)} px"
-                        ),
-                        width=preview_width
+                        passport_preview,
+                        caption="Passport Size Preview",
+                        width=150
                     )
 
-                    live_preview.close()
+                    passport_preview.close()
 
-                st.caption(
-                    "Change width or height to see "
-                    "the crop update automatically."
-                )
+                # CUSTOM DIMENSIONS OPTION
 
-            st.divider()
+                else:
 
-            # OUTPUT SETTINGS
+                    st.subheader("Enter Custom Dimensions")
 
-            st.subheader("Output Settings")
+                    col1, col2 = st.columns([1, 1.2])
 
-            output_format = st.selectbox(
-                "Select Output Format",
-                ["JPG", "PNG"],
-                key="passport_output_format"
-            )
+                    with col1:
 
-            if output_format == "JPG":
+                        width = st.number_input(
+                            "Width (Pixels)",
+                            min_value=1,
+                            max_value=10000,
+                            value=100,
+                            step=1,
+                            key="passport_width"
+                        )
 
-                jpg_quality = st.slider(
-                    "JPG Quality",
-                    min_value=50,
-                    max_value=100,
-                    value=95,
-                    step=5,
-                    key="passport_jpg_quality"
-                )
+                        height = st.number_input(
+                            "Height (Pixels)",
+                            min_value=1,
+                            max_value=10000,
+                            value=200,
+                            step=1,
+                            key="passport_height"
+                        )
 
-            else:
+                        st.info(
+                            f"Selected Dimensions: "
+                            f"{int(width)} × "
+                            f"{int(height)} pixels"
+                        )
 
-                jpg_quality = 95
+                    with col2:
 
-            st.caption(
-                "Crop Position: Centre | "
-                "Output dimensions will be exact."
-            )
+                        st.markdown("**Live Crop Preview**")
 
-            st.divider()
+                        # PREVIEW SIZE LIMIT
+                        # Maximum preview area: 320 x 320 pixels
 
-            # CHECK WHETHER SETTINGS HAVE CHANGED
+                        scale = min(
+                            320 / int(width),
+                            320 / int(height)
+                        )
 
-            current_config = (
-                uploaded_photo.name,
-                uploaded_photo.size,
-                resize_mode,
-                int(width),
-                int(height),
-                output_format,
-                jpg_quality
-            )
+                        preview_width = max(
+                            1,
+                            int(int(width) * scale)
+                        )
 
-            if (
-                st.session_state.get("passport_output_config")
-                != current_config
-            ):
+                        preview_height = max(
+                            1,
+                            int(int(height) * scale)
+                        )
 
-                st.session_state.pop(
-                    "passport_output", None
-                )
+                        # LIVE CROP PREVIEW
 
-                st.session_state.pop(
-                    "passport_filename", None
-                )
-
-                st.session_state.pop(
-                    "passport_mime", None
-                )
-
-                st.session_state.pop(
-                    "passport_width_result", None
-                )
-
-                st.session_state.pop(
-                    "passport_height_result", None
-                )
-
-                st.session_state.pop(
-                    "passport_size_result", None
-                )
-
-                st.session_state.pop(
-                    "passport_output_config", None
-                )
-
-            # RESIZE BUTTON
-
-            if st.button(
-                "✂️ Resize Photograph",
-                use_container_width=True
-            ):
-
-                try:
-
-                    with st.spinner("Resizing photograph..."):
-
-                        # APPLY EXACT CROP AND DIMENSIONS
-
-                        resized_image = ImageOps.fit(
+                        live_preview = ImageOps.fit(
                             original_image,
-                            (int(width), int(height)),
+                            (preview_width, preview_height),
                             method=Image.Resampling.LANCZOS,
                             centering=(0.5, 0.5)
                         )
 
-                        output_buffer = io.BytesIO()
-
-                        # JPG OUTPUT
-
-                        if output_format == "JPG":
-
-                            # White background for transparent images
-
-                            rgba_image = resized_image.convert("RGBA")
-
-                            background = Image.new(
-                                "RGB",
-                                rgba_image.size,
-                                (255, 255, 255)
-                            )
-
-                            background.paste(
-                                rgba_image,
-                                mask=rgba_image.getchannel("A")
-                            )
-
-                            background.save(
-                                output_buffer,
-                                format="JPEG",
-                                quality=jpg_quality,
-                                optimize=True
-                            )
-
-                            background.close()
-                            rgba_image.close()
-
-                            file_extension = "jpg"
-                            mime_type = "image/jpeg"
-
-                        # PNG OUTPUT
-
-                        else:
-
-                            resized_image.save(
-                                output_buffer,
-                                format="PNG",
-                                optimize=True
-                            )
-
-                            file_extension = "png"
-                            mime_type = "image/png"
-
-                        # GET OUTPUT DATA
-
-                        output_bytes = output_buffer.getvalue()
-
-                        original_name = uploaded_photo.name.rsplit(
-                            ".", 1
-                        )[0]
-
-                        # SAVE OUTPUT IN SESSION STATE
-
-                        st.session_state["passport_output"] = (
-                            output_bytes
+                        st.image(
+                            live_preview,
+                            caption=(
+                                f"Preview: {int(width)} × "
+                                f"{int(height)} px"
+                            ),
+                            width=preview_width
                         )
 
-                        st.session_state["passport_filename"] = (
-                            f"{original_name}_resized."
-                            f"{file_extension}"
-                        )
+                        live_preview.close()
 
-                        st.session_state["passport_mime"] = (
-                            mime_type
-                        )
-
-                        st.session_state["passport_width_result"] = (
-                            int(width)
-                        )
-
-                        st.session_state["passport_height_result"] = (
-                            int(height)
-                        )
-
-                        st.session_state["passport_size_result"] = (
-                            len(output_bytes) / 1024
-                        )
-
-                        st.session_state["passport_output_config"] = (
-                            current_config
-                        )
-
-                        resized_image.close()
-                        output_buffer.close()
-
-                    st.success(
-                        "Photograph resized successfully!"
+                    st.caption(
+                        "Change width or height to see "
+                        "the crop update automatically."
                     )
-
-                except Exception as error:
-
-                    st.error(
-                        f"Photo resizing failed: {error}"
-                    )
-
-            # DISPLAY GENERATED PHOTO
-
-            if "passport_output" in st.session_state:
 
                 st.divider()
 
-                st.subheader("Resized Photograph")
+                # OUTPUT SETTINGS
 
-                st.image(
-                    st.session_state["passport_output"],
-                    caption="Final Resized Photograph",
-                    width=180
+                st.subheader("Output Settings")
+
+                output_format = st.selectbox(
+                    "Select Output Format",
+                    ["JPG", "PNG"],
+                    key="passport_output_format"
                 )
 
-                col1, col2 = st.columns(2)
+                if output_format == "JPG":
 
-                with col1:
-
-                    st.metric(
-                        "Output Width",
-                        f"{st.session_state['passport_width_result']} px"
+                    jpg_quality = st.slider(
+                        "JPG Quality",
+                        min_value=50,
+                        max_value=100,
+                        value=95,
+                        step=5,
+                        key="passport_jpg_quality"
                     )
 
-                with col2:
+                else:
 
-                    st.metric(
-                        "Output Height",
-                        f"{st.session_state['passport_height_result']} px"
-                    )
+                    jpg_quality = 95
 
-                st.metric(
-                    "Output File Size",
-                    f"{st.session_state['passport_size_result']:.2f} KB"
+                st.caption(
+                    "Crop Position: Centre | "
+                    "Output dimensions will be exact."
                 )
 
-                # DOWNLOAD BUTTON
+                st.divider()
 
-                st.download_button(
-                    label="⬇️ Download Resized Photograph",
-                    data=st.session_state["passport_output"],
-                    file_name=st.session_state["passport_filename"],
-                    mime=st.session_state["passport_mime"],
+                # CHECK WHETHER SETTINGS HAVE CHANGED
+
+                current_config = (
+                    uploaded_photo.name,
+                    uploaded_photo.size,
+                    resize_mode,
+                    int(width),
+                    int(height),
+                    output_format,
+                    jpg_quality
+                )
+
+                if (
+                    st.session_state.get("passport_output_config")
+                    != current_config
+                ):
+
+                    st.session_state.pop(
+                        "passport_output", None
+                    )
+
+                    st.session_state.pop(
+                        "passport_filename", None
+                    )
+
+                    st.session_state.pop(
+                        "passport_mime", None
+                    )
+
+                    st.session_state.pop(
+                        "passport_width_result", None
+                    )
+
+                    st.session_state.pop(
+                        "passport_height_result", None
+                    )
+
+                    st.session_state.pop(
+                        "passport_size_result", None
+                    )
+
+                    st.session_state.pop(
+                        "passport_output_config", None
+                    )
+
+                # RESIZE BUTTON
+
+                if st.button(
+                    "✂️ Resize Photograph",
                     use_container_width=True
+                ):
+
+                    try:
+
+                        with st.spinner("Resizing photograph..."):
+
+                            # APPLY EXACT CROP AND DIMENSIONS
+
+                            resized_image = ImageOps.fit(
+                                original_image,
+                                (int(width), int(height)),
+                                method=Image.Resampling.LANCZOS,
+                                centering=(0.5, 0.5)
+                            )
+
+                            output_buffer = io.BytesIO()
+
+                            # JPG OUTPUT
+
+                            if output_format == "JPG":
+
+                                # White background for transparent images
+
+                                rgba_image = resized_image.convert("RGBA")
+
+                                background = Image.new(
+                                    "RGB",
+                                    rgba_image.size,
+                                    (255, 255, 255)
+                                )
+
+                                background.paste(
+                                    rgba_image,
+                                    mask=rgba_image.getchannel("A")
+                                )
+
+                                background.save(
+                                    output_buffer,
+                                    format="JPEG",
+                                    quality=jpg_quality,
+                                    optimize=True
+                                )
+
+                                background.close()
+                                rgba_image.close()
+
+                                file_extension = "jpg"
+                                mime_type = "image/jpeg"
+
+                            # PNG OUTPUT
+
+                            else:
+
+                                resized_image.save(
+                                    output_buffer,
+                                    format="PNG",
+                                    optimize=True
+                                )
+
+                                file_extension = "png"
+                                mime_type = "image/png"
+
+                            # GET OUTPUT DATA
+
+                            output_bytes = output_buffer.getvalue()
+
+                            original_name = uploaded_photo.name.rsplit(
+                                ".", 1
+                            )[0]
+
+                            # SAVE OUTPUT IN SESSION STATE
+
+                            st.session_state["passport_output"] = (
+                                output_bytes
+                            )
+
+                            st.session_state["passport_filename"] = (
+                                f"{original_name}_resized."
+                                f"{file_extension}"
+                            )
+
+                            st.session_state["passport_mime"] = (
+                                mime_type
+                            )
+
+                            st.session_state["passport_width_result"] = (
+                                int(width)
+                            )
+
+                            st.session_state["passport_height_result"] = (
+                                int(height)
+                            )
+
+                            st.session_state["passport_size_result"] = (
+                                len(output_bytes) / 1024
+                            )
+
+                            st.session_state["passport_output_config"] = (
+                                current_config
+                            )
+
+                            resized_image.close()
+                            output_buffer.close()
+
+                        st.success(
+                            "Photograph resized successfully!"
+                        )
+
+                    except Exception as error:
+
+                        st.error(
+                            f"Photo resizing failed: {error}"
+                        )
+
+                # DISPLAY GENERATED PHOTO
+
+                if "passport_output" in st.session_state:
+
+                    st.divider()
+
+                    st.subheader("Resized Photograph")
+
+                    st.image(
+                        st.session_state["passport_output"],
+                        caption="Final Resized Photograph",
+                        width=180
+                    )
+
+                    col1, col2 = st.columns(2)
+
+                    with col1:
+
+                        st.metric(
+                            "Output Width",
+                            f"{st.session_state['passport_width_result']} px"
+                        )
+
+                    with col2:
+
+                        st.metric(
+                            "Output Height",
+                            f"{st.session_state['passport_height_result']} px"
+                        )
+
+                    st.metric(
+                        "Output File Size",
+                        f"{st.session_state['passport_size_result']:.2f} KB"
+                    )
+
+                    # DOWNLOAD BUTTON
+
+                    st.download_button(
+                        label="⬇️ Download Resized Photograph",
+                        data=st.session_state["passport_output"],
+                        file_name=st.session_state["passport_filename"],
+                        mime=st.session_state["passport_mime"],
+                        use_container_width=True
+                    )
+
+            except Exception as error:
+
+                st.error(
+                    f"Photo processing failed: {error}"
                 )
 
-        except Exception as error:
+        else:
 
-            st.error(
-                f"Photo processing failed: {error}"
+            st.info(
+                "Please upload a JPG, JPEG or PNG photograph "
+                "to get started."
             )
 
-    else:
-
-        st.info(
-            "Please upload a JPG, JPEG or PNG photograph "
-            "to get started."
-        )
-
-
+    # ==========================================
+    # FOOTER - LEGAL LINKS (SEPARATE FROM APP TOOLS)
+    # ==========================================
+    st.markdown(
+        """
+        <div style="margin-top: 55px; padding: 18px 8px; border-top: 1px solid rgba(128,128,128,0.28); text-align: center;">
+            <a href="?page=privacy" target="_self" style="color: #6b7fd7; text-decoration: none; font-size: 14px; font-weight: 600;">Privacy Policy</a>
+            <span style="padding: 0 10px; opacity: 0.5;">|</span>
+            <a href="?page=terms" target="_self" style="color: #6b7fd7; text-decoration: none; font-size: 14px; font-weight: 600;">Terms &amp; Conditions</a>
+            <span style="padding: 0 10px; opacity: 0.5;">|</span>
+            <a href="?page=about" target="_self" style="color: #6b7fd7; text-decoration: none; font-size: 14px; font-weight: 600;">About Us</a>
+            <span style="padding: 0 10px; opacity: 0.5;">|</span>
+            <a href="?page=contact" target="_self" style="color: #6b7fd7; text-decoration: none; font-size: 14px; font-weight: 600;">Contact Us</a>
+            <div style="font-size: 12px; opacity: 0.68; margin-top: 7px;">© 2026 JPG to PDF Converter &amp; Resizer</div>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
